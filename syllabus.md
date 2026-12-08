@@ -9,14 +9,12 @@ The course gives knowledge and skills in the construction and use of algorithms 
 
 # Entry requirements
 
-## GU
-
 To be eligible for this course, students must have:
 
 - Course participation in at least 15 credits in programming, of which at least 10 credits completed.
 - Completed courses of at least 7.5 credits in discrete mathematics or algebra.
 
-## Chalmers
+## Chalmers override
 
 - Completed courses of at least 7.5 credits in object-oriented programming, including recursive functions and methods.
    - Alternatively, at least 6 credits in object-oriented programming, and 6 credits in introductory computer engineering.
@@ -84,3 +82,7 @@ Peter Ljunglöf, Alex Gerdes, and Jonas Duregård (2027). *The pocket book of Al
 The course can be taught together with Chalmers.
 
 The course replaces the course DIT182, 7.5 credits. The course cannot be included in a degree which contains DIT182. Neither can the course be included in a degree which is based on another degree in which the course DIT182 is included.
+
+## Chalmers
+
+None
