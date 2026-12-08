@@ -9,14 +9,12 @@ Kursen ger kunskaper och färdigheter i konstruktion och användning av algoritm
 
 # Förkunskapskrav
 
-## GU
-
 För att vara behörig till kursen ska studenten ha :
 
 - Genomgångna kurser om minst 15 hp i programmering, varav minst 10 hp avklarade.
 - Avklarade kurser om minst 7,5 hp i diskret matematik eller algebra.
 
-## Chalmers
+## Chalmers – ersättningstext
 
 - Avklarade kurser om minst 7,5 hp i objektorienterad programmering, inklusive rekursiva funktioner och metoder.
    - Alternativt, minst 6 hp i objektorienterad programmering och 6 hp i grundläggande datorteknik.
@@ -84,3 +82,7 @@ Peter Ljunglöf, Alex Gerdes, och Jonas Duregård (2027). *The pocket book of Al
 Kursen kan samläsas med Chalmers.
 
 Kursen ersätter kursen DIT182, 7,5 hp. Den här kursen kan inte ingå i en examen som innehåller DIT182. Den kan inte heller ingå i en examen som bygger på en annan examen där DIT182 ingår.
+
+## Chalmers
+
+Inga
