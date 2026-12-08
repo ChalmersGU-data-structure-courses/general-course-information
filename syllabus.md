@@ -1,106 +1,86 @@
-# Official syllabus
+This is the English version of the syllabus, [go here to see the Swedish version](syllabus-sv.md).
+Note that the course DAT525 has 1.5 credits of assignments instead of 3.0.
 
-This is a mixture of the course syllabi for the courses DIT183, DAT038, DAT495, DAT525, and TDA417. 
+# Purpose
 
-----
-
-## English version
-
-### Entry requirements
-
-To be eligible for this course, students must have successfully completed:
-- 15 hec in programming, of which at least 10 hec completed,
-- 7.5 hec in discrete mathematics, completed.
-
-### Content
-
-Data structures and algorithms are fundamental building blocks in almost all software products.
-Knowledge and skills in data abstraction, data structures, and algorithms are important in the construction, use, and maintenance of adaptable, reusable, correct, and efficient program components.
+Data structures and algorithms are fundamental building blocks in almost all software products. Knowledge and skills in data abstraction, data structures, and algorithms are important in the construction, use, and maintenance of adaptable, reusable, correct, and efficient program components.
 
 The course gives knowledge and skills in the construction and use of algorithms and data structures, an introduction to various techniques for the analysis of algorithms, and insights in the advantages of using data abstraction in program development.
 
+# Entry requirements
+
+## GU
+
+To be eligible for this course, students must have:
+
+- Course participation in at least 15 credits in programming, of which at least 10 credits completed.
+- Completed courses of at least 7.5 credits in discrete mathematics or algebra.
+
+## Chalmers
+
+- Completed courses of at least 7.5 credits in object-oriented programming, including recursive functions and methods.
+   - Alternatively, at least 6 credits in object-oriented programming, and 6 credits in introductory computer engineering.
+- Completed courses of at least 7.5 credits in mathematics, including basic concepts such as sets, functions, relations, graphs, logarithms and proofs by induction.
+
+# Content
+
 The following topics are covered by the course:
-- abstract data types,
-- data structures and algorithms focusing on imperative och object-oriented languages,
-- common data structures such as arrays, linked lists, unbalanced and balanced trees, heaps, and hash tables,
-- how these can be used to implement abstract data types such as stacks, queues, priority queues, maps, sets, and graphs,
-- standard algorithms for these data structures, including their resource demands,
-- searching and sorting algorithms,
-- using different libraries for data structures and algorithms,
-- basic complexity analysis of data structures and algorithms.
 
-### Leaning objectives
+- abstract data types
+- data structures and algorithms focusing on imperative och object-oriented languages
+- using invariants to design and implement efficient data structures
+- common data structures such as arrays, linked lists, unbalanced and balanced trees, heaps, and hash tables
+- how these can be used to implement abstract data types such as stacks, queues, priority queues, maps, sets, and graphs
+- standard algorithms for these data structures, including their resource demands
+- searching and sorting algorithms
+- using different libraries for data structures and algorithms
+- basic complexity analysis of data structures and algorithms
 
-On successful completion of the course the student will be able to:
+# Learning outcomes
 
-**Knowledge and understanding**
-- explain basic abstract data types and data structures, including lists, queues, hash tables, trees, and graphs,
-- explain some of the algorithms used to manipulate and query these data structures in an efficient way, and explain why they are correct,
+## Knowledge and understanding
 
-**Competence and skills**
-- apply basic abstract data types and data structures, and algorithms related to these,
-- implement and use abstract data types as interfaces, and data structures as classes, in an object-oriented programming language,
-- read, specify, and describe algorithms, at a higher level of abstraction than code,
+- explain basic abstract data types and data structures, including lists, queues, hash tables, trees, and graphs
+- explain some of the algorithms used to manipulate and query these data structures in an efficient way, and explain why they are correct
 
-**Judgement and approach**
-- analyse the efficiency of basic algorithms and data structures,
-- make informed choices between different data structures and algorithms for different applications.
+## Skills and abilities
 
-### Examination format
+- apply basic abstract data types and data structures, and algorithms related to these
+- implement and use abstract data types as interfaces, and data structures as classes, in an object-oriented programming language
+- read, specify, and describe algorithms, at a higher level of abstraction than code
 
-The course is examined by an individual written exam (4.5 hec), and assignments carried out in groups (3.0 hec).
-(In the course DAT525 the assignments give 1.5 hp.)
+## Judgement and approach
 
-The grading scale comprises: 5, 4, 3, and Fail (U).
-The final grade is given based on the grade for the written exam.
+- analyse the efficiency of basic algorithms and data structures
+- make informed choices between different data structures and algorithms for different applications
 
-----
+# Teaching and learning activities
 
-## Swedish version
+The teaching consists of lectures, exercises and supervised group work.
 
-### Behörighetskrav
+# Examination and assessment
 
-För att vara behörig till kursen ska studenten ha avklarat:
-- 15 hp programmering, varav minst 10 hp avklarade
-- 7,5 hp diskret matematik, avklarade
+The course is examined by an individual written hall exam, and assignments that are partly carried out individually and partly in groups.
 
-### Innehåll
+# Grading
 
-Datastrukturer och algoritmer utgör grundläggande byggstenar i nästan alla programvaror.
-Kunskaper och färdigheter i dataabstraktion, datastrukturer och algoritmer är nödvändiga vid konstruktion, användning och underhåll av förändringsbara, återanvändbara, korrekta och effektiva programkomponenter.
+*Sub-courses*
 
-Kursen ger kunskaper och färdigheter i konstruktion och användning av algoritmer och datastrukturer, introduktion till algoritmanalys och dataabstraktion, samt insikter i fördelarna med dataabstraktion vid programutveckling.
+1. **Written hall examination**, 4.5 credits.
+   Grading scale: Pass with distinction (5), Pass with credit (4), Pass (3) and Fail (U).
+2. **Assignments**, 3 credits.
+   Grading scale: Pass (G) and Fail (U).
 
-Följande ämnen täcks av kursen:
-- abstrakta datatyper,
-- datastrukturer och algoritmer, med fokus på imperativa och objektorienterade programmeringsspråk,
-- vanliga datastrukturer, såsom fält (arrayer), länkade listor, obalanserade och balanserade träd, heapar och hashtabeller,
-- hur dessa kan användas för att implementera abstrakta datatyper, såsom stackar, köer, prioritetsköer, avbildningar, mängder och grafer,
-- standardalgoritmer för dessa datastrukturer, inklusive deras resurskrav,
-- söknings- och sorteringsalgoritmer,
-- att använda olika bibliotek för datastrukturer och algoritmer,
-- grundläggande komplexitetsanalys av datastrukturer och algoritmer.
+The grading scale comprises: Pass with distinction (5), Pass with credit (4), Pass (3) and Fail (U). The final grade is given based on the grade for the written exam.
 
-### Lärandemål
+# Course literature
 
-Efter godkänd kurs ska studenten kunna:
+Peter Ljunglöf, Alex Gerdes, and Jonas Duregård (2027). *The pocket book of Algorithms and Data Structures*, Studentlitteratur. Also available as a free online book.
 
-**Kunskap och förståelse**
-- redogöra för grundläggande abstrakta datatyper och datastrukturer, bland annat listor, köer, hashtabeller, träd och grafer,
-- redogöra för några av de algoritmer som används för att effektivt hantera dessa datastrukturer, och förklara varför de är korrekta,
+# Other regulations
 
-**Färdigheter och förmåga**
-- tillämpa grundläggande abstrakta datatyper och datastrukturer, samt algoritmer relaterade till dessa,
-- implementera och använda abstrakta datatyper som gränssnitt, och datastrukturer som klasser, i ett objektorienterat programmeringsspråk,
-- läsa, specificera och beskriva algoritmer, på en högre abstraktionsnivå än programkod,
+## GU
 
-**Värderingsförmåga och förhållningssätt**
-- analysera effektivitet hos grundläggande algoritmer och datastrukturer,
-- göra välgrundade val mellan olika datastrukturer och algoritmer för olika tillämpningar.
+The course can be taught together with Chalmers.
 
-### Examinationsformer
-
-Kursen examineras genom en skritlig salstentamen (4,5 hp), och inlämningsuppgifter som genomförs i grupp (3.0 hp).
-(I kursen DAT525 ger inlämningsuppgifterna 1.5 hp.)
-
-På kursen ges något av betygen 5, 4, 3, och Underkänd (U). Det slutliga betyget bestäms utifrån betyget på den skriftliga tentamen.
+The course replaces the course DIT182, 7.5 credits. The course cannot be included in a degree which contains DIT182. Neither can the course be included in a degree which is based on another degree in which the course DIT182 is included.
